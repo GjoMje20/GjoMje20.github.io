@@ -1,0 +1,38 @@
+#ufo{
+    height: 100px;
+    position: absolute;
+
+
+  
+}
+
+body{
+    position: relative;
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+    background: #3d3d3d;
+    background: linear-gradient(90deg, rgba(61, 61, 61, 1) 0%, rgba(25, 162, 212, 1) 50%, rgba(242, 146, 56, 1) 94%);
+}  
+@keyframes spinning {
+    0%{
+        transform: translate(-50%,-50%)rotate(0deg);
+    }
+    100%{
+        transform: translate(-50%,-50%)rotate(3600deg);
+    }
+    
+    
+}
+.spin{
+    animation: spinning 3s infinite;
+}
+#count{
+    font-size: 40px;
+    left: 0;
+    bottom: 0;
+    position: absolute;
+    padding: 20px;
+    color: white;
+    margin: 0;
+}
